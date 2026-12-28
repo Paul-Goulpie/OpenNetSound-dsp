@@ -49,6 +49,41 @@ support` in the terminal are harmless. The USB drivers of the Analog Devices int
 do not work under Wine: they are not needed, the program is not downloaded from
 SigmaStudio+ but exported and loaded by the kernel driver.
 
+## Updating the firmware
+
+1. Change the program in SigmaStudio+, save the project and compile it
+   (Action > Link Compile, Shift+F7).
+2. Export the download sequence: Action > Export System Files, into a directory outside this
+   repository. The exported files carry the Analog Devices license notice and are not
+   published: only the values they hold go into the firmware source.
+3. Write the firmware source in meta-opennetsound:
+
+   ```sh
+   ons-dspfw import <export dir>/opennetsound-ta4100_ADAU145xSchematic_0_TxBuffer.dat \
+       -o meta-opennetsound/recipes-bsp/opennetsound-dsp-firmware/files/ta4100.dspfw
+   ```
+
+   `ons-dspfw` is in `recipes-bsp/opennetsound-dsp-firmware/files/`. The import leaves out
+   the registers that the kernel driver sets itself (soft reset, hibernate, PLL, CLKOUT).
+4. Commit the project here, then the firmware source in meta-opennetsound with the commit of
+   the project in its message.
+
+The program can be tried on a board without a new image: build it with
+`ons-dspfw build ta4100.dspfw -o ta4100-dsp.bin`, copy it to
+`/lib/firmware/opennetsound/ta4100-dsp.bin` and restart.
+
+## Project
+
+- Platform: a custom platform with the ADAU1452, controlled over SPI. The USBi adaptor of the
+  system view is never used: SigmaStudio+ only needs it to link the program.
+- Clocks: 12.288 MHz on MCLK, PLL divided by 4 and multiplied by 96, CLKOUT at 256 fs,
+  clock generator 1 at 48 kHz.
+- Serial port 0 (serial inputs and outputs 0-7): codec, clocks from the codec. Serial port 1
+  (serial inputs and outputs 16-23): SAI2 of the SoC, clocks from the DSP. Both in TDM of 8
+  slots of 32 bits, left justified, 24-bit words.
+- MP6 to MP9, MP12 and MP13: outputs towards the SoC.
+- Program: pass-through, SoC slots to the DAC and ADC slots to the SoC.
+
 ## License
 
 MIT, see [COPYING.MIT](COPYING.MIT).

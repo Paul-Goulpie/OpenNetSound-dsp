@@ -49,6 +49,41 @@ support` dans le terminal sont sans conséquence. Les pilotes USB des boîtiers 
 d'Analog Devices ne fonctionnent pas sous Wine : ils ne sont pas nécessaires, le programme
 n'est pas téléchargé depuis SigmaStudio+ mais exporté puis chargé par le pilote noyau.
 
+## Mettre à jour le firmware
+
+1. Modifier le programme dans SigmaStudio+, enregistrer le projet et le compiler
+   (Action > Link Compile, Maj+F7).
+2. Exporter la séquence de chargement : Action > Export System Files, dans un répertoire hors
+   de ce dépôt. Les fichiers exportés portent la mention de licence d'Analog Devices et ne
+   sont pas publiés : seules les valeurs qu'ils contiennent vont dans la source du firmware.
+3. Écrire la source du firmware dans meta-opennetsound :
+
+   ```sh
+   ons-dspfw import <répertoire d'export>/opennetsound-ta4100_ADAU145xSchematic_0_TxBuffer.dat \
+       -o meta-opennetsound/recipes-bsp/opennetsound-dsp-firmware/files/ta4100.dspfw
+   ```
+
+   `ons-dspfw` est dans `recipes-bsp/opennetsound-dsp-firmware/files/`. L'import écarte les
+   registres que le pilote du noyau règle lui-même (reset logiciel, hibernation, PLL, CLKOUT).
+4. Commiter le projet ici, puis la source du firmware dans meta-opennetsound en citant le
+   commit du projet dans le message.
+
+Le programme peut s'essayer sur une carte sans nouvelle image : le construire avec
+`ons-dspfw build ta4100.dspfw -o ta4100-dsp.bin`, le copier dans
+`/lib/firmware/opennetsound/ta4100-dsp.bin` et redémarrer.
+
+## Projet
+
+- Plateforme : une plateforme personnalisée avec l'ADAU1452, piloté en SPI. L'adaptateur USBi
+  de la vue système ne sert jamais : SigmaStudio+ en a seulement besoin pour lier le programme.
+- Horloges : 12,288 MHz sur MCLK, PLL divisée par 4 et multipliée par 96, CLKOUT à 256 fs,
+  générateur d'horloge 1 à 48 kHz.
+- Port série 0 (entrées et sorties série 0-7) : codec, horloges venant du codec. Port série 1
+  (entrées et sorties série 16-23) : SAI2 du SoC, horloges venant du DSP. Les deux en TDM de
+  8 voies de 32 bits, left justified, mots de 24 bits.
+- MP6 à MP9, MP12 et MP13 : sorties vers le SoC.
+- Programme : passage direct, voies du SoC vers le DAC et voies de l'ADC vers le SoC.
+
 ## Licence
 
 MIT, voir [COPYING.MIT](COPYING.MIT).
