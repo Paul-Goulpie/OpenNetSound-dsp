@@ -1,0 +1,2 @@
+# SigmaStudio+ writes its files with CRLF line endings: keep them as they are
+*.ssprj -text
