@@ -1,2 +1,4 @@
 # Compiler output of SigmaStudio+, written next to the project
 /opennetsound-ta4100/
+# Python environment of generate.py
+/.venv/
