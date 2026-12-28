@@ -105,6 +105,11 @@ CLOCKS = {
 ROUTES = [(16 + i, i, "Playback %d" % (i + 1)) for i in range(8)]   # SoC -> DAC
 ROUTES += [(i, 16 + i, "Capture %d" % (i + 1)) for i in range(8)]   # ADC -> SoC
 
+# Test program for the latency measurement (--loopback): the capture slots of
+# the SoC get its own playback slots back, through the same processing, in
+# place of the ADC. The DAC still gets the playback slots.
+LOOPBACK_ROUTES = ROUTES[:8] + [(16 + i, 16 + i, "Capture %d" % (i + 1)) for i in range(8)]
+
 # Processing of each channel: volume, then mute, then the output. The peak
 # meter follows the volume, before the mute, so that a muted channel still
 # shows its signal. Volume and mute ramp (RC slew) to avoid clicks.
@@ -199,7 +204,7 @@ class Studio:
         return uid
 
 
-def build_project(studio):
+def build_project(studio, routes):
     """Build the project, return the controls as NAME=MODULE.PARAMETER."""
     studio.call("CloseProject")
     message = studio.call("CreateNewProject", PROJECT)
@@ -232,18 +237,22 @@ def build_project(studio):
     top = {0: 50, 16: 1200}
     inputs = {0: studio.add(SCHEMATIC, INPUT_0_15, 50, top[0]),
               16: studio.add(SCHEMATIC, INPUT_16_31, 50, top[16])}
-    used = {src for src, _, _ in ROUTES}
+    used = {src for src, _, _ in routes}
     for base, uid in inputs.items():
         for ch in range(16):
             studio.set(uid, "InUseCh%d" % (base + ch), "true" if base + ch in used else "false")
     controls = []
-    for src, dst, name in ROUTES:
+    rows = []
+    for src, dst, name in routes:
         y = top[src // 16 * 16] + 130 * (src % 16)
-        volume = studio.block(VOLUME, 350, y, name + " Volume", VOLUME_SETTINGS)
-        mute = studio.block(MUTE, 550, y, name + " Switch", MUTE_SETTINGS)
-        out = studio.block(OUTPUT, 750, y, name, {"SelectedOPChannel": "Ch%d" % dst})
-        envelope = studio.block(ENVELOPE, 550, y + 60, name + " Envelope", ENVELOPE_SETTINGS)
-        readback = studio.block(READBACK, 750, y + 60, name + " Peak", {})
+        # A second route from the same input goes to the right of the first
+        x = 1000 * rows.count(src)
+        rows.append(src)
+        volume = studio.block(VOLUME, x + 350, y, name + " Volume", VOLUME_SETTINGS)
+        mute = studio.block(MUTE, x + 550, y, name + " Switch", MUTE_SETTINGS)
+        out = studio.block(OUTPUT, x + 750, y, name, {"SelectedOPChannel": "Ch%d" % dst})
+        envelope = studio.block(ENVELOPE, x + 550, y + 60, name + " Envelope", ENVELOPE_SETTINGS)
+        readback = studio.block(READBACK, x + 750, y + 60, name + " Peak", {})
         studio.connect(inputs[src // 16 * 16], "Ch%d_out" % src, volume, "Input0")
         studio.connect(volume, "Output0", mute, "Input0")
         studio.connect(mute, "Output0", out, "Input")
@@ -289,6 +298,10 @@ def main():
     parser.add_argument("-o", "--output",
                         help="firmware source to write, e.g. meta-opennetsound/recipes-bsp/"
                              "opennetsound-dsp-firmware/files/ta4100.dspfw")
+    parser.add_argument("--loopback", action="store_true",
+                        help="test program sending the playback slots of the SoC back to "
+                             "its capture slots, for latency measurements; the project is "
+                             "saved in the export directory, not in this repository")
     args = parser.parse_args()
 
     export_dir = args.export_dir or tempfile.mkdtemp(prefix="ons-dsp-export-")
@@ -302,8 +315,12 @@ def main():
         studio = Studio(args.sigmastudio, args.host, args.port)
         try:
             print("building the project")
-            controls = build_project(studio)
-            project = os.path.join(HERE, PROJECT + ".ssprj")
+            if args.loopback:
+                controls = build_project(studio, LOOPBACK_ROUTES)
+                project = os.path.join(os.path.abspath(export_dir), PROJECT + "-loopback.ssprj")
+            else:
+                controls = build_project(studio, ROUTES)
+                project = os.path.join(HERE, PROJECT + ".ssprj")
             studio.call("SaveProject", windows_path(project))
             print("saved %s" % project)
             # Export does not compile: it takes the last compiled program.

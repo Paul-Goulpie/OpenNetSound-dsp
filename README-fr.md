@@ -117,6 +117,23 @@ Le programme peut s'essayer sur une carte sans nouvelle image : le construire av
 `ons-dspfw build ta4100.dspfw -o ta4100-dsp.bin`, le copier dans
 `/lib/firmware/opennetsound/ta4100-dsp.bin` et redémarrer.
 
+### Programme de boucle pour les mesures de latence
+
+`--loopback` construit un programme de test où les voies de capture du SoC reçoivent ses
+propres voies de lecture, par les mêmes volume, mute et vu-mètre, à la place de l'ADC ; le DAC
+reçoit toujours la lecture. Il permet de mesurer la latence du chemin numérique sans câble,
+avec `ons-latency` de meta-opennetsound. Le projet est enregistré dans le dossier d'export,
+jamais dans ce dépôt, et le firmware ne sert qu'aux tests :
+
+```sh
+.venv/bin/python generate.py --loopback -o /tmp/ta4100-loopback.dspfw
+../meta-opennetsound/recipes-bsp/opennetsound-dsp-firmware/files/ons-dspfw \
+    build /tmp/ta4100-loopback.dspfw -o /tmp/ta4100-dsp.bin
+```
+
+Copier `ta4100-dsp.bin` dans `/lib/firmware/opennetsound/` sur la carte, redémarrer, lancer
+`ons-latency`, puis remettre le firmware normal.
+
 ### Sécurité
 
 Le serveur de scripting écoute sur toutes les interfaces réseau (0.0.0.0:9090) et n'a pas

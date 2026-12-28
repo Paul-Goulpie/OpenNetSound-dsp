@@ -113,6 +113,23 @@ The program can be tried on a board without a new image: build it with
 `ons-dspfw build ta4100.dspfw -o ta4100-dsp.bin`, copy it to
 `/lib/firmware/opennetsound/ta4100-dsp.bin` and restart.
 
+### Loopback program for latency measurements
+
+`--loopback` builds a test program where the capture slots of the SoC get its own playback
+slots back, through the same volume, mute and meter, in place of the ADC; the DAC still gets
+the playback. It measures the latency of the digital path without any cable, with
+`ons-latency` of meta-opennetsound. The project is saved in the export directory, never in
+this repository, and the firmware is only for tests:
+
+```sh
+.venv/bin/python generate.py --loopback -o /tmp/ta4100-loopback.dspfw
+../meta-opennetsound/recipes-bsp/opennetsound-dsp-firmware/files/ons-dspfw \
+    build /tmp/ta4100-loopback.dspfw -o /tmp/ta4100-dsp.bin
+```
+
+Copy `ta4100-dsp.bin` to `/lib/firmware/opennetsound/` on the board, restart, run
+`ons-latency`, then put the normal firmware back.
+
 ### Security
 
 The scripting server listens on all the network interfaces (0.0.0.0:9090) and has no
