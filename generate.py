@@ -39,6 +39,10 @@ ADAU1452 = PLUGIN + "Processors.ADAU1452_v1.0.0.0"
 INPUT_0_15 = PLUGIN + "Algorithms.IO.Sigma300.Sample.Input0to15_v1.0.0.0"
 INPUT_16_31 = PLUGIN + "Algorithms.IO.Sigma300.Sample.Input16to31_v1.0.0.0"
 OUTPUT = PLUGIN + "Algorithms.Sigma300.Output_v1.0.0.0"
+VOLUME = PLUGIN + "Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0"
+MUTE = PLUGIN + "Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0"
+ENVELOPE = PLUGIN + "Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0"
+READBACK = PLUGIN + "Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0"
 
 DSP = "ADAU1452_0"
 SCHEMATIC = "ADAU145xSchematic_0"
@@ -96,9 +100,24 @@ CLOCKS = {
     "CLK_GEN1_N_reg_CLOCKGEN1_N": "1",
 }
 
-# Routing, serial input channel -> serial output channel
-ROUTES = [(16 + i, i) for i in range(8)]       # SoC slots -> DAC slots
-ROUTES += [(i, 16 + i) for i in range(8)]      # ADC slots -> SoC slots
+# Routing, serial input channel -> serial output channel, with the name of
+# the channel in the controls
+ROUTES = [(16 + i, i, "Playback %d" % (i + 1)) for i in range(8)]   # SoC -> DAC
+ROUTES += [(i, 16 + i, "Capture %d" % (i + 1)) for i in range(8)]   # ADC -> SoC
+
+# Processing of each channel: volume, then mute, then the output. The peak
+# meter follows the volume, before the mute, so that a muted channel still
+# shows its signal. Volume and mute ramp (RC slew) to avoid clicks.
+#
+# Controls of each channel, as exposed by the kernel driver (ALSA bytes
+# controls holding one 8.24 fixed-point word, big endian):
+#   "<channel> Volume"           linear gain, 0x01000000 = 0 dB (maximum)
+#   "<channel> Switch"           0x01000000 = sound on, 0 = muted
+#   "ReadBack <channel> Peak"    peak envelope, 0x01000000 = 0 dBFS, read from
+#                                the DSP at each read
+VOLUME_SETTINGS = {"SlewType": "RC", "GainMin": "-80", "GainMax": "0", "Gain": "0"}
+MUTE_SETTINGS = {"SlewType": "RC", "Mute": "false"}
+ENVELOPE_SETTINGS = {"Hold": "0", "Decay": "10"}
 
 # Register values the firmware must hold: these are the values of the
 # board, decoded and checked against the original firmware.
@@ -171,8 +190,17 @@ class Studio:
     def connect(self, source, source_pin, target, target_pin):
         self.call("AddConnectionV2", source, source_pin, target, target_pin)
 
+    def block(self, plugin, x, y, label, settings):
+        uid = self.add(SCHEMATIC, plugin, x, y)
+        # Labels take no spaces
+        self.call("UpdateLabel", uid, label.replace(" ", "_"))
+        for prop, value in settings.items():
+            self.set(uid, prop, value)
+        return uid
+
 
 def build_project(studio):
+    """Build the project, return the controls as NAME=MODULE.PARAMETER."""
     studio.call("CloseProject")
     message = studio.call("CreateNewProject", PROJECT)
     found = re.search(r"Controller Uid is :(\S+) and Canvas Uid is (\S+)", " ".join(message))
@@ -199,30 +227,50 @@ def build_project(studio):
         studio.set(DSP, "MP%d_MODE_reg_MP_MODE" % n, "Output without pull-up")
         studio.set(DSP, "MP%d_WRITE_reg_MP_REG_WRITE" % n, "MP pin output on")
 
-    # Schematic: each input block on the left, and in front of it one output
-    # block per routed channel
-    top = {0: 50, 16: 750}
+    # Schematic: each input block on the left, and in front of it one row
+    # per routed channel: volume, mute and output, with the peak meter below
+    top = {0: 50, 16: 1200}
     inputs = {0: studio.add(SCHEMATIC, INPUT_0_15, 50, top[0]),
               16: studio.add(SCHEMATIC, INPUT_16_31, 50, top[16])}
-    used = {src for src, _ in ROUTES}
+    used = {src for src, _, _ in ROUTES}
     for base, uid in inputs.items():
         for ch in range(16):
             studio.set(uid, "InUseCh%d" % (base + ch), "true" if base + ch in used else "false")
-    for src, dst in ROUTES:
-        out = studio.add(SCHEMATIC, OUTPUT, 450, top[src // 16 * 16] + 80 * (src % 16))
-        studio.set(out, "SelectedOPChannel", "Ch%d" % dst)
-        studio.connect(inputs[src // 16 * 16], "Ch%d_out" % src, out, "Input")
+    controls = []
+    for src, dst, name in ROUTES:
+        y = top[src // 16 * 16] + 130 * (src % 16)
+        volume = studio.block(VOLUME, 350, y, name + " Volume", VOLUME_SETTINGS)
+        mute = studio.block(MUTE, 550, y, name + " Switch", MUTE_SETTINGS)
+        out = studio.block(OUTPUT, 750, y, name, {"SelectedOPChannel": "Ch%d" % dst})
+        envelope = studio.block(ENVELOPE, 550, y + 60, name + " Envelope", ENVELOPE_SETTINGS)
+        readback = studio.block(READBACK, 750, y + 60, name + " Peak", {})
+        studio.connect(inputs[src // 16 * 16], "Ch%d_out" % src, volume, "Input0")
+        studio.connect(volume, "Output0", mute, "Input0")
+        studio.connect(mute, "Output0", out, "Input")
+        studio.connect(volume, "Output0", envelope, "Input")
+        studio.connect(envelope, "Output", readback, "Input")
+        # The export names the modules by their label
+        label = name.replace(" ", "_")
+        controls += ["%s Volume=%s_Volume.Gain" % (name, label),
+                     "%s Switch=%s_Switch.Mute" % (name, label),
+                     "ReadBack %s Peak=%s_Peak.Value" % (name, label)]
+    return controls
 
 
-def check_firmware_source(path):
+def check_firmware_source(path, controls):
     values = dict(RESET_VALUES)
+    names = set()
     with open(path, encoding="utf-8") as source:
         for line in source:
             words = line.split()
             if len(words) == 3 and words[0] == "reg":
                 values[words[1]] = int(words[2], 0)
+            found = re.match(r'control\s+"([^"]+)"', line)
+            if found:
+                names.add(found.group(1))
     errors = ["%s is 0x%04x, expected 0x%04x" % (name, values.get(name, -1), value)
               for name, value in EXPECTED.items() if values.get(name) != value]
+    errors += ["no control %s" % name for name in controls if name not in names]
     if errors:
         raise GenerateError("wrong registers in %s:\n  %s" % (path, "\n  ".join(errors)))
 
@@ -254,18 +302,24 @@ def main():
         studio = Studio(args.sigmastudio, args.host, args.port)
         try:
             print("building the project")
-            build_project(studio)
+            controls = build_project(studio)
             project = os.path.join(HERE, PROJECT + ".ssprj")
             studio.call("SaveProject", windows_path(project))
             print("saved %s" % project)
+            # Export does not compile: it takes the last compiled program.
+            # The connection to the USBi fails without an error and is not
+            # needed.
+            studio.call("LinkCompileConnect")
             studio.call("Export", PROJECT, windows_path(export_dir))
             print("exported to %s" % export_dir)
         finally:
             studio.close()
         txbuffer = os.path.join(export_dir, "%s_%s_TxBuffer.dat" % (PROJECT, SCHEMATIC))
-        subprocess.run([sys.executable, args.ons_dspfw, "import", txbuffer, "-o", output],
-                       check=True)
-        check_firmware_source(output)
+        command = [sys.executable, args.ons_dspfw, "import", txbuffer, "-o", output]
+        for control in controls:
+            command += ["-c", control]
+        subprocess.run(command, check=True)
+        check_firmware_source(output, [c.split("=")[0] for c in controls])
         print("wrote %s, registers checked" % output)
     except (GenerateError, OSError, subprocess.CalledProcessError) as err:
         print("generate.py: %s" % err, file=sys.stderr)

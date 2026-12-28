@@ -56,16 +56,21 @@ n'est pas téléchargé depuis SigmaStudio+ mais exporté puis chargé par le pi
 ### Principe
 
 - `generate.py` contient la description de la carte (horloges, ports série, broches
-  multifonctions) et du programme (routage), sous forme de données Python.
+  multifonctions) et du programme (routage, traitement de chaque voie, contrôles), sous forme
+  de données Python.
 - Il pilote un SigmaStudio+ lancé par son serveur de scripting : Apache Thrift, protocole
   binaire, port TCP 9090. L'interface est décrite par `SdkScripting.Thrift`, et le client
   Python généré à partir d'elle est installé avec SigmaStudio+, dans
   `Examples/ScriptingClient/` ; `generate.py` utilise ce client, il n'est pas copié ici.
 - Il ferme le projet ouvert dans SigmaStudio+ **sans l'enregistrer**, crée un nouveau projet,
   ajoute l'adaptateur USBi, la plateforme personnalisée et l'ADAU1452, règle les registres,
-  construit la schématique, puis enregistre `opennetsound-ta4100.ssprj` et exporte le projet.
-- Il lance `ons-dspfw import` sur l'export, puis vérifie les valeurs de registres de la source
-  du firmware par rapport aux valeurs de la carte. SigmaStudio+ accepte n'importe quel texte
+  construit la schématique, puis enregistre `opennetsound-ta4100.ssprj`, compile et exporte
+  le projet. L'export de l'API ne compile pas de lui-même : il reprend le dernier programme
+  compilé, le script compile donc d'abord (`LinkCompileConnect` ; la connexion à l'USBi
+  échoue sans erreur et ne sert pas).
+- Il lance `ons-dspfw import` sur l'export, avec la liste des paramètres à exposer en
+  contrôles ALSA, puis vérifie les valeurs de registres de la source du firmware par rapport
+  aux valeurs de la carte, et la présence de chaque contrôle. SigmaStudio+ accepte n'importe quel texte
   pour une propriété sans erreur : c'est cette vérification qui détecte un mauvais réglage.
 - L'export va dans un répertoire hors de ce dépôt (un répertoire temporaire par défaut) : les
   fichiers exportés portent la mention de licence d'Analog Devices et ne sont pas publiés.
@@ -96,7 +101,7 @@ n'est pas téléchargé depuis SigmaStudio+ mais exporté puis chargé par le pi
        -o ../meta-opennetsound/recipes-bsp/opennetsound-dsp-firmware/files/ta4100.dspfw
    ```
 
-   Cela prend environ 15 secondes. Sans `-o`, la source du firmware est écrite dans le
+   Cela prend environ 40 secondes. Sans `-o`, la source du firmware est écrite dans le
    répertoire d'export, pour essayer une modification sans toucher à meta-opennetsound.
    `--export-dir` garde l'export dans un répertoire donné, `--sigmastudio` désigne un autre
    répertoire d'installation.
@@ -130,7 +135,46 @@ lancer SigmaStudio+ que lorsqu'il sert.
   8 voies de 32 bits, left justified, mots de 24 bits. Les ports 2 et 3, inutilisés, sont
   esclaves d'horloge.
 - MP6 à MP9, MP12 et MP13 : sorties vers le SoC.
-- Programme : passage direct, voies du SoC vers le DAC et voies de l'ADC vers le SoC.
+- Programme : les 8 voies du SoC vont vers les voies du DAC (« Playback 1 » à « Playback 8 »)
+  et les 8 voies de l'ADC vers les voies du SoC (« Capture 1 » à « Capture 8 »). Chaque voie
+  passe par un volume et un mute, tous deux avec une rampe (RC slew) pour éviter les clics ;
+  un vu-mètre crête (enveloppe crête, retombée par défaut) suit le volume, avant le mute, de
+  sorte qu'une voie coupée montre encore son signal.
+
+## Contrôles
+
+Le pilote du noyau expose les paramètres du programme en contrôles ALSA de la carte son.
+Chacun est un contrôle d'octets qui contient un mot en virgule fixe 8.24, big endian
+(`0x01000000` = 1,0) :
+
+| Contrôle | Valeur |
+|----------|--------|
+| `Playback N Volume`, `Capture N Volume` | gain linéaire, de 0 à `0x01000000` (0 dB, le maximum) |
+| `Playback N Switch`, `Capture N Switch` | `0x01000000` : son actif, `0` : coupé |
+| `ReadBack Playback N Peak`, `ReadBack Capture N Peak` | niveau crête, `0x01000000` = 0 dBFS ; relu dans le DSP à chaque lecture |
+
+En dB : `20 * log10(valeur / 0x01000000)`. Exemples avec `amixer` :
+
+```sh
+amixer -c0 controls | grep Playback
+amixer -c0 cset name='Playback 1 Volume' 0x00,0x80,0x00,0x00    # -6 dB
+amixer -c0 cset name='Playback 1 Switch' 0x00,0x00,0x00,0x00    # mute
+amixer -c0 cget name='ReadBack Playback 1 Peak'
+```
+
+Testé sur la TA4100 : un sinus à 1 kHz à -20 dBFS sur la voie 1 se lit `0x001997ea`
+(-20,0 dBFS) à 0 dB et `0x000ccbad` (-26,0 dBFS) à -6 dB ; un volume à 0 ou un switch coupé
+donne une voie de capture silencieuse.
+
+Limites :
+
+- Les vu-mètres de capture ne bougent que pendant un flux de capture : la liaison codec vers
+  DSP de la carte son n'est alimentée qu'à ce moment-là. Les vu-mètres de lecture montrent le
+  signal du SoC, donc rien non plus sans flux de lecture.
+- Les valeurs sont écrites telles quelles, sans le safeload du DSP : sans problème pour un
+  contrôle d'un mot, comme ici.
+- Les valeurs de volume et de crête sont des mots bruts, la conversion en dB est laissée à
+  l'application (API d'OpenNetSound).
 
 ## Licence
 

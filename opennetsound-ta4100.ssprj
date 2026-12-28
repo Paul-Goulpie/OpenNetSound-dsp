@@ -2200,7 +2200,71 @@
                             "Link_14",
                             "Link_15",
                             "Link_16",
-                            "Link_17"
+                            "Link_17",
+                            "Link_18",
+                            "Link_19",
+                            "Link_20",
+                            "Link_21",
+                            "Link_22",
+                            "Link_23",
+                            "Link_24",
+                            "Link_25",
+                            "Link_26",
+                            "Link_27",
+                            "Link_28",
+                            "Link_29",
+                            "Link_30",
+                            "Link_31",
+                            "Link_32",
+                            "Link_33",
+                            "Link_34",
+                            "Link_35",
+                            "Link_36",
+                            "Link_37",
+                            "Link_38",
+                            "Link_39",
+                            "Link_40",
+                            "Link_41",
+                            "Link_42",
+                            "Link_43",
+                            "Link_44",
+                            "Link_45",
+                            "Link_46",
+                            "Link_47",
+                            "Link_48",
+                            "Link_49",
+                            "Link_50",
+                            "Link_51",
+                            "Link_52",
+                            "Link_53",
+                            "Link_54",
+                            "Link_55",
+                            "Link_56",
+                            "Link_57",
+                            "Link_58",
+                            "Link_59",
+                            "Link_60",
+                            "Link_61",
+                            "Link_62",
+                            "Link_63",
+                            "Link_64",
+                            "Link_65",
+                            "Link_66",
+                            "Link_67",
+                            "Link_68",
+                            "Link_69",
+                            "Link_70",
+                            "Link_71",
+                            "Link_72",
+                            "Link_73",
+                            "Link_74",
+                            "Link_75",
+                            "Link_76",
+                            "Link_77",
+                            "Link_78",
+                            "Link_79",
+                            "Link_80",
+                            "Link_81"
                           ]
                         }
                       }
@@ -2295,13 +2359,95 @@
                         "Angle": 0.0,
                         "Position": {
                           "X": 50.0,
-                          "Y": 750.0
+                          "Y": 1200.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
                         "Label": "Input16to31_0",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_0",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 1200.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_1_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_0",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 1200.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_1_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2330,14 +2476,172 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
-                          "Y": 750.0
+                          "X": 750.0,
+                          "Y": 1200.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_0",
+                        "Label": "Playback_1",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_0",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 1260.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_1_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_0",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 1260.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_1_Peak",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_1",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 1330.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_2_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_1",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 1330.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_2_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2366,14 +2670,172 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
-                          "Y": 830.0
+                          "X": 750.0,
+                          "Y": 1330.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_1",
+                        "Label": "Playback_2",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_1",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 1390.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_2_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_1",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 1390.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_2_Peak",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_2",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 1460.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_3_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_2",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 1460.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_3_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2402,14 +2864,172 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
-                          "Y": 910.0
+                          "X": 750.0,
+                          "Y": 1460.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_2",
+                        "Label": "Playback_3",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_2",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 1520.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_3_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_2",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 1520.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_3_Peak",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_3",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 1590.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_4_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_3",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 1590.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_4_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2438,14 +3058,172 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
-                          "Y": 990.0
+                          "X": 750.0,
+                          "Y": 1590.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_3",
+                        "Label": "Playback_4",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_3",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 1650.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_4_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_3",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 1650.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_4_Peak",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_4",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 1720.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_5_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_4",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 1720.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_5_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2474,14 +3252,172 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
-                          "Y": 1070.0
+                          "X": 750.0,
+                          "Y": 1720.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_4",
+                        "Label": "Playback_5",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_4",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 1780.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_5_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_4",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 1780.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_5_Peak",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_5",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 1850.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_6_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_5",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 1850.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_6_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2510,14 +3446,172 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
-                          "Y": 1150.0
+                          "X": 750.0,
+                          "Y": 1850.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_5",
+                        "Label": "Playback_6",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_5",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 1910.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_6_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_5",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 1910.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_6_Peak",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_6",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 1980.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_7_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_6",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 1980.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_7_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2546,14 +3640,172 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
-                          "Y": 1230.0
+                          "X": 750.0,
+                          "Y": 1980.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_6",
+                        "Label": "Playback_7",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_6",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 2040.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_7_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_6",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 2040.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_7_Peak",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_7",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 2110.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_8_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_7",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 2110.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_8_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2582,14 +3834,172 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
-                          "Y": 1310.0
+                          "X": 750.0,
+                          "Y": 2110.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_7",
+                        "Label": "Playback_8",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_7",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 2170.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_8_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_7",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 2170.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Playback_8_Peak",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_8",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 50.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_1_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_8",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 50.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_1_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2618,14 +4028,172 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
+                          "X": 750.0,
                           "Y": 50.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_8",
+                        "Label": "Capture_1",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_8",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 110.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_1_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_8",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 110.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_1_Peak",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_9",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 180.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_2_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_9",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 180.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_2_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2654,14 +4222,172 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
-                          "Y": 130.0
+                          "X": 750.0,
+                          "Y": 180.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_9",
+                        "Label": "Capture_2",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_9",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 240.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_2_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_9",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 240.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_2_Peak",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_10",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 310.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_3_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_10",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 310.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_3_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2690,14 +4416,172 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
-                          "Y": 210.0
+                          "X": 750.0,
+                          "Y": 310.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_10",
+                        "Label": "Capture_3",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_10",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 370.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_3_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_10",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 370.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_3_Peak",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_11",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 440.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_4_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_11",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 440.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_4_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2726,14 +4610,172 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
-                          "Y": 290.0
+                          "X": 750.0,
+                          "Y": 440.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_11",
+                        "Label": "Capture_4",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_11",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 500.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_4_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_11",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 500.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_4_Peak",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_12",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 570.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_5_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_12",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 570.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_5_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2762,14 +4804,172 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
-                          "Y": 370.0
+                          "X": 750.0,
+                          "Y": 570.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_12",
+                        "Label": "Capture_5",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_12",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 630.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_5_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_12",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 630.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_5_Peak",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_13",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 700.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_6_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_13",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 700.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_6_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2798,14 +4998,172 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
-                          "Y": 450.0
+                          "X": 750.0,
+                          "Y": 700.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_13",
+                        "Label": "Capture_6",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_13",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 760.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_6_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_13",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 760.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_6_Peak",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_14",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 830.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_7_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_14",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 830.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_7_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2834,14 +5192,172 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
-                          "Y": 530.0
+                          "X": 750.0,
+                          "Y": 830.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_14",
+                        "Label": "Capture_7",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_14",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 890.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_7_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_14",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 890.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_7_Peak",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.SingleVolumeControl_v1.0.0.0",
+                        "Name": "Single Volume Control",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "SingleVolumeControl_15",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Gain": 0.0,
+                          "GainMax": 0.0,
+                          "GainMin": -80.0,
+                          "GainResolution": 1,
+                          "IsDBChosen": true,
+                          "SlewType": "RC",
+                          "CustomVal": 8330.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 350.0,
+                          "Y": 960.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_8_Volume",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Gain.Sigma300.Sample.Mute_v1.0.0.0",
+                        "Name": "Mute",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Mute_15",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "NumChannels": 1,
+                          "Mute": false,
+                          "SetTunable": false,
+                          "SlewType": "RC",
+                          "CustomVal": 8330
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 960.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_8_Switch",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2870,14 +5386,90 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 450.0,
-                          "Y": 610.0
+                          "X": 750.0,
+                          "Y": 960.0
                         },
                         "Size": {
                           "Height": 1.0,
                           "Width": 1.0
                         },
-                        "Label": "Output_15",
+                        "Label": "Capture_8",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.DynamicsProcessors.Sigma300.Sample.EnvelopePeak_v1.0.0.0",
+                        "Name": "Peak Envelope",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "EnvelopePeak_15",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "Hold": 0.0,
+                          "Decay": 10.0,
+                          "SetTunable": false
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 550.0,
+                          "Y": 1020.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_8_Envelope",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.BasicAlgorithms.Sigma300.Sample.DSPReadBack_v1.0.0.0",
+                        "Name": "DSP Readback",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "DSPReadBack_15",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "IsDouble": true,
+                          "ReadValue": 0,
+                          "EnableContinuousReadback": false,
+                          "FormatX": 8,
+                          "FormatY": 24
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 750.0,
+                          "Y": 1020.0
+                        },
+                        "Size": {
+                          "Height": 1.0,
+                          "Width": 1.0
+                        },
+                        "Label": "Capture_8_Peak",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2890,43 +5482,43 @@
                         "Uid": "Link_2",
                         "SourceUid": "Input16to31_0",
                         "SourcePinName": "Ch16_out",
+                        "TargetUid": "SingleVolumeControl_0",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_3",
+                        "SourceUid": "SingleVolumeControl_0",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_0",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_4",
+                        "SourceUid": "Mute_0",
+                        "SourcePinName": "Output0",
                         "TargetUid": "Output_0",
                         "TargetPinName": "Input",
                         "LinkType": "SampleAnalog",
                         "Points": []
                       },
                       {
-                        "Uid": "Link_3",
-                        "SourceUid": "Input16to31_0",
-                        "SourcePinName": "Ch17_out",
-                        "TargetUid": "Output_1",
-                        "TargetPinName": "Input",
-                        "LinkType": "SampleAnalog",
-                        "Points": []
-                      },
-                      {
-                        "Uid": "Link_4",
-                        "SourceUid": "Input16to31_0",
-                        "SourcePinName": "Ch18_out",
-                        "TargetUid": "Output_2",
-                        "TargetPinName": "Input",
-                        "LinkType": "SampleAnalog",
-                        "Points": []
-                      },
-                      {
                         "Uid": "Link_5",
-                        "SourceUid": "Input16to31_0",
-                        "SourcePinName": "Ch19_out",
-                        "TargetUid": "Output_3",
+                        "SourceUid": "SingleVolumeControl_0",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_0",
                         "TargetPinName": "Input",
                         "LinkType": "SampleAnalog",
                         "Points": []
                       },
                       {
                         "Uid": "Link_6",
-                        "SourceUid": "Input16to31_0",
-                        "SourcePinName": "Ch20_out",
-                        "TargetUid": "Output_4",
+                        "SourceUid": "EnvelopePeak_0",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_0",
                         "TargetPinName": "Input",
                         "LinkType": "SampleAnalog",
                         "Points": []
@@ -2934,98 +5526,674 @@
                       {
                         "Uid": "Link_7",
                         "SourceUid": "Input16to31_0",
-                        "SourcePinName": "Ch21_out",
-                        "TargetUid": "Output_5",
-                        "TargetPinName": "Input",
+                        "SourcePinName": "Ch17_out",
+                        "TargetUid": "SingleVolumeControl_1",
+                        "TargetPinName": "Input0",
                         "LinkType": "SampleAnalog",
                         "Points": []
                       },
                       {
                         "Uid": "Link_8",
-                        "SourceUid": "Input16to31_0",
-                        "SourcePinName": "Ch22_out",
-                        "TargetUid": "Output_6",
-                        "TargetPinName": "Input",
+                        "SourceUid": "SingleVolumeControl_1",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_1",
+                        "TargetPinName": "Input0",
                         "LinkType": "SampleAnalog",
                         "Points": []
                       },
                       {
                         "Uid": "Link_9",
-                        "SourceUid": "Input16to31_0",
-                        "SourcePinName": "Ch23_out",
-                        "TargetUid": "Output_7",
+                        "SourceUid": "Mute_1",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Output_1",
                         "TargetPinName": "Input",
                         "LinkType": "SampleAnalog",
                         "Points": []
                       },
                       {
                         "Uid": "Link_10",
-                        "SourceUid": "Input0to15_0",
-                        "SourcePinName": "Ch0_out",
-                        "TargetUid": "Output_8",
+                        "SourceUid": "SingleVolumeControl_1",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_1",
                         "TargetPinName": "Input",
                         "LinkType": "SampleAnalog",
                         "Points": []
                       },
                       {
                         "Uid": "Link_11",
-                        "SourceUid": "Input0to15_0",
-                        "SourcePinName": "Ch1_out",
-                        "TargetUid": "Output_9",
+                        "SourceUid": "EnvelopePeak_1",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_1",
                         "TargetPinName": "Input",
                         "LinkType": "SampleAnalog",
                         "Points": []
                       },
                       {
                         "Uid": "Link_12",
-                        "SourceUid": "Input0to15_0",
-                        "SourcePinName": "Ch2_out",
-                        "TargetUid": "Output_10",
-                        "TargetPinName": "Input",
+                        "SourceUid": "Input16to31_0",
+                        "SourcePinName": "Ch18_out",
+                        "TargetUid": "SingleVolumeControl_2",
+                        "TargetPinName": "Input0",
                         "LinkType": "SampleAnalog",
                         "Points": []
                       },
                       {
                         "Uid": "Link_13",
-                        "SourceUid": "Input0to15_0",
-                        "SourcePinName": "Ch3_out",
-                        "TargetUid": "Output_11",
-                        "TargetPinName": "Input",
+                        "SourceUid": "SingleVolumeControl_2",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_2",
+                        "TargetPinName": "Input0",
                         "LinkType": "SampleAnalog",
                         "Points": []
                       },
                       {
                         "Uid": "Link_14",
-                        "SourceUid": "Input0to15_0",
-                        "SourcePinName": "Ch4_out",
-                        "TargetUid": "Output_12",
+                        "SourceUid": "Mute_2",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Output_2",
                         "TargetPinName": "Input",
                         "LinkType": "SampleAnalog",
                         "Points": []
                       },
                       {
                         "Uid": "Link_15",
-                        "SourceUid": "Input0to15_0",
-                        "SourcePinName": "Ch5_out",
-                        "TargetUid": "Output_13",
+                        "SourceUid": "SingleVolumeControl_2",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_2",
                         "TargetPinName": "Input",
                         "LinkType": "SampleAnalog",
                         "Points": []
                       },
                       {
                         "Uid": "Link_16",
-                        "SourceUid": "Input0to15_0",
-                        "SourcePinName": "Ch6_out",
-                        "TargetUid": "Output_14",
+                        "SourceUid": "EnvelopePeak_2",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_2",
                         "TargetPinName": "Input",
                         "LinkType": "SampleAnalog",
                         "Points": []
                       },
                       {
                         "Uid": "Link_17",
+                        "SourceUid": "Input16to31_0",
+                        "SourcePinName": "Ch19_out",
+                        "TargetUid": "SingleVolumeControl_3",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_18",
+                        "SourceUid": "SingleVolumeControl_3",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_3",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_19",
+                        "SourceUid": "Mute_3",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Output_3",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_20",
+                        "SourceUid": "SingleVolumeControl_3",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_3",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_21",
+                        "SourceUid": "EnvelopePeak_3",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_3",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_22",
+                        "SourceUid": "Input16to31_0",
+                        "SourcePinName": "Ch20_out",
+                        "TargetUid": "SingleVolumeControl_4",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_23",
+                        "SourceUid": "SingleVolumeControl_4",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_4",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_24",
+                        "SourceUid": "Mute_4",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Output_4",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_25",
+                        "SourceUid": "SingleVolumeControl_4",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_4",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_26",
+                        "SourceUid": "EnvelopePeak_4",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_4",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_27",
+                        "SourceUid": "Input16to31_0",
+                        "SourcePinName": "Ch21_out",
+                        "TargetUid": "SingleVolumeControl_5",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_28",
+                        "SourceUid": "SingleVolumeControl_5",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_5",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_29",
+                        "SourceUid": "Mute_5",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Output_5",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_30",
+                        "SourceUid": "SingleVolumeControl_5",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_5",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_31",
+                        "SourceUid": "EnvelopePeak_5",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_5",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_32",
+                        "SourceUid": "Input16to31_0",
+                        "SourcePinName": "Ch22_out",
+                        "TargetUid": "SingleVolumeControl_6",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_33",
+                        "SourceUid": "SingleVolumeControl_6",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_6",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_34",
+                        "SourceUid": "Mute_6",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Output_6",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_35",
+                        "SourceUid": "SingleVolumeControl_6",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_6",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_36",
+                        "SourceUid": "EnvelopePeak_6",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_6",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_37",
+                        "SourceUid": "Input16to31_0",
+                        "SourcePinName": "Ch23_out",
+                        "TargetUid": "SingleVolumeControl_7",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_38",
+                        "SourceUid": "SingleVolumeControl_7",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_7",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_39",
+                        "SourceUid": "Mute_7",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Output_7",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_40",
+                        "SourceUid": "SingleVolumeControl_7",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_7",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_41",
+                        "SourceUid": "EnvelopePeak_7",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_7",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_42",
+                        "SourceUid": "Input0to15_0",
+                        "SourcePinName": "Ch0_out",
+                        "TargetUid": "SingleVolumeControl_8",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_43",
+                        "SourceUid": "SingleVolumeControl_8",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_8",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_44",
+                        "SourceUid": "Mute_8",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Output_8",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_45",
+                        "SourceUid": "SingleVolumeControl_8",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_8",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_46",
+                        "SourceUid": "EnvelopePeak_8",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_8",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_47",
+                        "SourceUid": "Input0to15_0",
+                        "SourcePinName": "Ch1_out",
+                        "TargetUid": "SingleVolumeControl_9",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_48",
+                        "SourceUid": "SingleVolumeControl_9",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_9",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_49",
+                        "SourceUid": "Mute_9",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Output_9",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_50",
+                        "SourceUid": "SingleVolumeControl_9",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_9",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_51",
+                        "SourceUid": "EnvelopePeak_9",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_9",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_52",
+                        "SourceUid": "Input0to15_0",
+                        "SourcePinName": "Ch2_out",
+                        "TargetUid": "SingleVolumeControl_10",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_53",
+                        "SourceUid": "SingleVolumeControl_10",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_10",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_54",
+                        "SourceUid": "Mute_10",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Output_10",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_55",
+                        "SourceUid": "SingleVolumeControl_10",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_10",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_56",
+                        "SourceUid": "EnvelopePeak_10",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_10",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_57",
+                        "SourceUid": "Input0to15_0",
+                        "SourcePinName": "Ch3_out",
+                        "TargetUid": "SingleVolumeControl_11",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_58",
+                        "SourceUid": "SingleVolumeControl_11",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_11",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_59",
+                        "SourceUid": "Mute_11",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Output_11",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_60",
+                        "SourceUid": "SingleVolumeControl_11",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_11",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_61",
+                        "SourceUid": "EnvelopePeak_11",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_11",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_62",
+                        "SourceUid": "Input0to15_0",
+                        "SourcePinName": "Ch4_out",
+                        "TargetUid": "SingleVolumeControl_12",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_63",
+                        "SourceUid": "SingleVolumeControl_12",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_12",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_64",
+                        "SourceUid": "Mute_12",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Output_12",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_65",
+                        "SourceUid": "SingleVolumeControl_12",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_12",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_66",
+                        "SourceUid": "EnvelopePeak_12",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_12",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_67",
+                        "SourceUid": "Input0to15_0",
+                        "SourcePinName": "Ch5_out",
+                        "TargetUid": "SingleVolumeControl_13",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_68",
+                        "SourceUid": "SingleVolumeControl_13",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_13",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_69",
+                        "SourceUid": "Mute_13",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Output_13",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_70",
+                        "SourceUid": "SingleVolumeControl_13",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_13",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_71",
+                        "SourceUid": "EnvelopePeak_13",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_13",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_72",
+                        "SourceUid": "Input0to15_0",
+                        "SourcePinName": "Ch6_out",
+                        "TargetUid": "SingleVolumeControl_14",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_73",
+                        "SourceUid": "SingleVolumeControl_14",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_14",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_74",
+                        "SourceUid": "Mute_14",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Output_14",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_75",
+                        "SourceUid": "SingleVolumeControl_14",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_14",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_76",
+                        "SourceUid": "EnvelopePeak_14",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_14",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_77",
                         "SourceUid": "Input0to15_0",
                         "SourcePinName": "Ch7_out",
+                        "TargetUid": "SingleVolumeControl_15",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_78",
+                        "SourceUid": "SingleVolumeControl_15",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "Mute_15",
+                        "TargetPinName": "Input0",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_79",
+                        "SourceUid": "Mute_15",
+                        "SourcePinName": "Output0",
                         "TargetUid": "Output_15",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_80",
+                        "SourceUid": "SingleVolumeControl_15",
+                        "SourcePinName": "Output0",
+                        "TargetUid": "EnvelopePeak_15",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_81",
+                        "SourceUid": "EnvelopePeak_15",
+                        "SourcePinName": "Output",
+                        "TargetUid": "DSPReadBack_15",
                         "TargetPinName": "Input",
                         "LinkType": "SampleAnalog",
                         "Points": []
