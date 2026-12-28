@@ -1964,17 +1964,17 @@
                       "EnableVariantEditor": false,
                       "EnableIPAT": false,
                       "Input0to15Used": true,
-                      "Input16to31Used": false,
+                      "Input16to31Used": true,
                       "Input32to39Used": false,
                       "Input40to47Used": false,
                       "OutputCh0": true,
                       "OutputCh1": true,
-                      "OutputCh2": false,
-                      "OutputCh3": false,
-                      "OutputCh4": false,
-                      "OutputCh5": false,
-                      "OutputCh6": false,
-                      "OutputCh7": false,
+                      "OutputCh2": true,
+                      "OutputCh3": true,
+                      "OutputCh4": true,
+                      "OutputCh5": true,
+                      "OutputCh6": true,
+                      "OutputCh7": true,
                       "OutputCh8": false,
                       "OutputCh9": false,
                       "OutputCh10": false,
@@ -1983,14 +1983,14 @@
                       "OutputCh13": false,
                       "OutputCh14": false,
                       "OutputCh15": false,
-                      "OutputCh16": false,
-                      "OutputCh17": false,
-                      "OutputCh18": false,
-                      "OutputCh19": false,
-                      "OutputCh20": false,
-                      "OutputCh21": false,
-                      "OutputCh22": false,
-                      "OutputCh23": false,
+                      "OutputCh16": true,
+                      "OutputCh17": true,
+                      "OutputCh18": true,
+                      "OutputCh19": true,
+                      "OutputCh20": true,
+                      "OutputCh21": true,
+                      "OutputCh22": true,
+                      "OutputCh23": true,
                       "OutputCh24": false,
                       "OutputCh25": false,
                       "OutputCh26": false,
@@ -2161,7 +2161,21 @@
                           "$type": "System.Collections.ObjectModel.Collection`1[[System.String, mscorlib]], mscorlib",
                           "$values": [
                             "Link_0",
-                            "Link_1"
+                            "Link_1",
+                            "Link_4",
+                            "Link_5",
+                            "Link_6",
+                            "Link_7",
+                            "Link_8",
+                            "Link_9",
+                            "Link_10",
+                            "Link_11",
+                            "Link_12",
+                            "Link_13",
+                            "Link_14",
+                            "Link_15",
+                            "Link_16",
+                            "Link_17"
                           ]
                         }
                       }
@@ -2186,12 +2200,12 @@
                           "ExcludeExport": false,
                           "InUseCh0": true,
                           "InUseCh1": true,
-                          "InUseCh2": false,
-                          "InUseCh3": false,
-                          "InUseCh4": false,
-                          "InUseCh5": false,
-                          "InUseCh6": false,
-                          "InUseCh7": false,
+                          "InUseCh2": true,
+                          "InUseCh3": true,
+                          "InUseCh4": true,
+                          "InUseCh5": true,
+                          "InUseCh6": true,
+                          "InUseCh7": true,
                           "InUseCh8": false,
                           "InUseCh9": false,
                           "InUseCh10": false,
@@ -2204,8 +2218,8 @@
                         },
                         "Angle": 0.0,
                         "Position": {
-                          "X": 0.0,
-                          "Y": 300.0
+                          "X": -6.5510392609699863,
+                          "Y": 378.1
                         },
                         "Size": {
                           "Height": 424.0,
@@ -2235,7 +2249,7 @@
                           "BlockSize": 64,
                           "BlockSizeOut": 64,
                           "ExcludeExport": false,
-                          "SelectedOPChannel": "Ch0",
+                          "SelectedOPChannel": "Ch16",
                           "DataFormat": "Default (8.24 Format)"
                         },
                         "Angle": 0.0,
@@ -2271,7 +2285,7 @@
                           "BlockSize": 64,
                           "BlockSizeOut": 64,
                           "ExcludeExport": false,
-                          "SelectedOPChannel": "Ch1",
+                          "SelectedOPChannel": "Ch17",
                           "DataFormat": "Default (8.24 Format)"
                         },
                         "Angle": 0.0,
@@ -2284,6 +2298,561 @@
                           "Width": 86.0
                         },
                         "Label": "Output_1",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.IO.Sigma300.Sample.Input16to31_v1.0.0.0",
+                        "Name": "Input 16-31",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Input16to31_0",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "InUseCh16": true,
+                          "InUseCh17": true,
+                          "InUseCh18": true,
+                          "InUseCh19": true,
+                          "InUseCh20": true,
+                          "InUseCh21": true,
+                          "InUseCh22": true,
+                          "InUseCh23": true,
+                          "InUseCh24": false,
+                          "InUseCh25": false,
+                          "InUseCh26": false,
+                          "InUseCh27": false,
+                          "InUseCh28": false,
+                          "InUseCh29": false,
+                          "InUseCh30": false,
+                          "InUseCh31": false,
+                          "DataFormat": "Default (8.24 Format)"
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 899.0,
+                          "Y": 25.0
+                        },
+                        "Size": {
+                          "Height": 424.0,
+                          "Width": 77.0
+                        },
+                        "Label": "Input16to31_0",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Sigma300.Output_v1.0.0.0",
+                        "Name": "Output",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Output_2",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "SelectedOPChannel": "Ch0",
+                          "DataFormat": "Default (8.24 Format)"
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 1179.0,
+                          "Y": 25.0
+                        },
+                        "Size": {
+                          "Height": 64.0,
+                          "Width": 86.0
+                        },
+                        "Label": "Output_2",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Sigma300.Output_v1.0.0.0",
+                        "Name": "Output",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Output_3",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "SelectedOPChannel": "Ch1",
+                          "DataFormat": "Default (8.24 Format)"
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 1179.0,
+                          "Y": 185.0
+                        },
+                        "Size": {
+                          "Height": 64.0,
+                          "Width": 86.0
+                        },
+                        "Label": "Output_3",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Sigma300.Output_v1.0.0.0",
+                        "Name": "Output",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Output_4",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "SelectedOPChannel": "Ch2",
+                          "DataFormat": "Default (8.24 Format)"
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 1179.0,
+                          "Y": 345.0
+                        },
+                        "Size": {
+                          "Height": 64.0,
+                          "Width": 86.0
+                        },
+                        "Label": "Output_4",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Sigma300.Output_v1.0.0.0",
+                        "Name": "Output",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Output_5",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "SelectedOPChannel": "Ch3",
+                          "DataFormat": "Default (8.24 Format)"
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 1179.0,
+                          "Y": 505.0
+                        },
+                        "Size": {
+                          "Height": 64.0,
+                          "Width": 86.0
+                        },
+                        "Label": "Output_5",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Sigma300.Output_v1.0.0.0",
+                        "Name": "Output",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Output_6",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "SelectedOPChannel": "Ch4",
+                          "DataFormat": "Default (8.24 Format)"
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 1306.0,
+                          "Y": 28.0
+                        },
+                        "Size": {
+                          "Height": 64.0,
+                          "Width": 86.0
+                        },
+                        "Label": "Output_6",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Sigma300.Output_v1.0.0.0",
+                        "Name": "Output",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Output_7",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "SelectedOPChannel": "Ch5",
+                          "DataFormat": "Default (8.24 Format)"
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 1306.0,
+                          "Y": 189.0
+                        },
+                        "Size": {
+                          "Height": 64.0,
+                          "Width": 86.0
+                        },
+                        "Label": "Output_7",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Sigma300.Output_v1.0.0.0",
+                        "Name": "Output",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Output_8",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "SelectedOPChannel": "Ch6",
+                          "DataFormat": "Default (8.24 Format)"
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 1306.0,
+                          "Y": 349.0
+                        },
+                        "Size": {
+                          "Height": 64.0,
+                          "Width": 86.0
+                        },
+                        "Label": "Output_8",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Sigma300.Output_v1.0.0.0",
+                        "Name": "Output",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Output_9",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "SelectedOPChannel": "Ch7",
+                          "DataFormat": "Default (8.24 Format)"
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 1306.0,
+                          "Y": 510.0
+                        },
+                        "Size": {
+                          "Height": 64.0,
+                          "Width": 86.0
+                        },
+                        "Label": "Output_9",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Sigma300.Output_v1.0.0.0",
+                        "Name": "Output",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Output_10",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "SelectedOPChannel": "Ch18",
+                          "DataFormat": "Default (8.24 Format)"
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 206.0,
+                          "Y": 424.0
+                        },
+                        "Size": {
+                          "Height": 64.0,
+                          "Width": 86.0
+                        },
+                        "Label": "Output_10",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Sigma300.Output_v1.0.0.0",
+                        "Name": "Output",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Output_11",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "SelectedOPChannel": "Ch19",
+                          "DataFormat": "Default (8.24 Format)"
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 206.0,
+                          "Y": 585.0
+                        },
+                        "Size": {
+                          "Height": 64.0,
+                          "Width": 86.0
+                        },
+                        "Label": "Output_11",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Sigma300.Output_v1.0.0.0",
+                        "Name": "Output",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Output_12",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "SelectedOPChannel": "Ch20",
+                          "DataFormat": "Default (8.24 Format)"
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 206.0,
+                          "Y": 745.0
+                        },
+                        "Size": {
+                          "Height": 64.0,
+                          "Width": 86.0
+                        },
+                        "Label": "Output_12",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Sigma300.Output_v1.0.0.0",
+                        "Name": "Output",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Output_13",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "SelectedOPChannel": "Ch21",
+                          "DataFormat": "Default (8.24 Format)"
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 404.0,
+                          "Y": 424.0
+                        },
+                        "Size": {
+                          "Height": 64.0,
+                          "Width": 86.0
+                        },
+                        "Label": "Output_13",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Sigma300.Output_v1.0.0.0",
+                        "Name": "Output",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Output_14",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "SelectedOPChannel": "Ch22",
+                          "DataFormat": "Default (8.24 Format)"
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 404.0,
+                          "Y": 585.0
+                        },
+                        "Size": {
+                          "Height": 64.0,
+                          "Width": 86.0
+                        },
+                        "Label": "Output_14",
+                        "WritableChannels": [],
+                        "WritableShapes": [],
+                        "WriteableLinks": [],
+                        "AltShapes": [],
+                        "PropertyPresets": {}
+                      },
+                      {
+                        "PluginName": "AnalogDevices.Plugins.Algorithms.Sigma300.Output_v1.0.0.0",
+                        "Name": "Output",
+                        "InterfaceType": "AnalogDevices.TypeDefinitions.Plugins.IAlgorithm",
+                        "Uid": "Output_15",
+                        "WritableProperties": {
+                          "IsRemovable": true,
+                          "RestrictShape": false,
+                          "BoardKey": "",
+                          "IsLocked": false,
+                          "EncryptedString": "",
+                          "RepCount": 1,
+                          "FS": 48000,
+                          "FSOut": 48000,
+                          "BlockSize": 64,
+                          "BlockSizeOut": 64,
+                          "ExcludeExport": false,
+                          "SelectedOPChannel": "Ch23",
+                          "DataFormat": "Default (8.24 Format)"
+                        },
+                        "Angle": 0.0,
+                        "Position": {
+                          "X": 404.0,
+                          "Y": 745.0
+                        },
+                        "Size": {
+                          "Height": 64.0,
+                          "Width": 86.0
+                        },
+                        "Label": "Output_15",
                         "WritableChannels": [],
                         "WritableShapes": [],
                         "WriteableLinks": [],
@@ -2306,6 +2875,132 @@
                         "SourceUid": "Input0to15_0",
                         "SourcePinName": "Ch1_out",
                         "TargetUid": "Output_1",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_4",
+                        "SourceUid": "Input0to15_0",
+                        "SourcePinName": "Ch2_out",
+                        "TargetUid": "Output_10",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_5",
+                        "SourceUid": "Input0to15_0",
+                        "SourcePinName": "Ch3_out",
+                        "TargetUid": "Output_11",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_6",
+                        "SourceUid": "Input0to15_0",
+                        "SourcePinName": "Ch4_out",
+                        "TargetUid": "Output_12",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_7",
+                        "SourceUid": "Input0to15_0",
+                        "SourcePinName": "Ch5_out",
+                        "TargetUid": "Output_13",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_8",
+                        "SourceUid": "Input0to15_0",
+                        "SourcePinName": "Ch6_out",
+                        "TargetUid": "Output_14",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_9",
+                        "SourceUid": "Input0to15_0",
+                        "SourcePinName": "Ch7_out",
+                        "TargetUid": "Output_15",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_10",
+                        "SourceUid": "Input16to31_0",
+                        "SourcePinName": "Ch16_out",
+                        "TargetUid": "Output_2",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_11",
+                        "SourceUid": "Input16to31_0",
+                        "SourcePinName": "Ch17_out",
+                        "TargetUid": "Output_3",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_12",
+                        "SourceUid": "Input16to31_0",
+                        "SourcePinName": "Ch18_out",
+                        "TargetUid": "Output_4",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_13",
+                        "SourceUid": "Input16to31_0",
+                        "SourcePinName": "Ch19_out",
+                        "TargetUid": "Output_5",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_14",
+                        "SourceUid": "Input16to31_0",
+                        "SourcePinName": "Ch20_out",
+                        "TargetUid": "Output_6",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_15",
+                        "SourceUid": "Input16to31_0",
+                        "SourcePinName": "Ch21_out",
+                        "TargetUid": "Output_7",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_16",
+                        "SourceUid": "Input16to31_0",
+                        "SourcePinName": "Ch22_out",
+                        "TargetUid": "Output_8",
+                        "TargetPinName": "Input",
+                        "LinkType": "SampleAnalog",
+                        "Points": []
+                      },
+                      {
+                        "Uid": "Link_17",
+                        "SourceUid": "Input16to31_0",
+                        "SourcePinName": "Ch23_out",
+                        "TargetUid": "Output_9",
                         "TargetPinName": "Input",
                         "LinkType": "SampleAnalog",
                         "Points": []
@@ -2382,8 +3077,8 @@
     "AltShapes": [],
     "PropertyPresets": {}
   },
-  "LastActiveTabUid": "Diagram_0",
-  "LastActiveTabName": "Diagram_0",
+  "LastActiveTabUid": "ADAU145xSchematic_0",
+  "LastActiveTabName": "ADAU145xSchematic_0",
   "LastActiveTabIsConfig": false,
   "LastActiveTabIsEditable": true,
   "ProjectResizedState": false
