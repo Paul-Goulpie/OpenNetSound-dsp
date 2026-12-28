@@ -168,9 +168,9 @@ donne une voie de capture silencieuse.
 
 Limites :
 
-- Les vu-mètres de capture ne bougent que pendant un flux de capture : la liaison codec vers
-  DSP de la carte son n'est alimentée qu'à ce moment-là. Les vu-mètres de lecture montrent le
-  signal du SoC, donc rien non plus sans flux de lecture.
+- Les vu-mètres de capture fonctionnent sans flux de capture : le pilote garde l'ADC et la
+  liaison codec vers DSP alimentés. Les vu-mètres de lecture montrent le signal du SoC, donc
+  rien sans flux de lecture ; le côté DAC n'est alimenté que pendant la lecture.
 - Les valeurs sont écrites telles quelles, sans le safeload du DSP : sans problème pour un
   contrôle d'un mot, comme ici.
 - Les valeurs de volume et de crête sont des mots bruts, la conversion en dB est laissée à

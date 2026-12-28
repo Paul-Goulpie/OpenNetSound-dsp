@@ -163,9 +163,9 @@ capture slot.
 
 Limits:
 
-- The capture meters only move while a capture stream is open: the codec to DSP link of the
-  sound card is only powered then. The playback meters show the signal of the SoC, so
-  nothing either without a playback stream.
+- The capture meters work without a capture stream: the driver keeps the ADC and the codec
+  to DSP link powered. The playback meters show the signal of the SoC, so nothing without a
+  playback stream; the DAC side is only powered during playback.
 - The values are written as they are, without the safeload of the DSP: fine for a control
   of one word, as here.
 - The volume and peak values are raw words, the conversion to dB is left to the
